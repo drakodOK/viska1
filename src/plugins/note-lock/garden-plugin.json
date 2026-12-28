@@ -1,0 +1,56 @@
+{
+  "id": "note-lock",
+  "name": "Note Lock (Casual Privacy)",
+  "version": "1.2.1",
+  "description": "A client-side password screen for casual privacy with optional navigation and search/feed filtering; not encryption or secure access control.",
+  "author": "koltensaccount",
+  "hooks": "index.js",
+  "slots": {
+    "common.head": "templates/lock.njk",
+    "common.footer": "templates/preview.njk"
+  },
+  "styles": [
+    "styles/note-lock.css"
+  ],
+  "scripts": [
+    "assets/note-lock.js",
+    "assets/preview-guard.js"
+  ],
+  "settings": [
+    {
+      "key": "showFileBrowser",
+      "name": "Show file browser while locked",
+      "description": "Keep site navigation usable while a note is locked so visitors can leave a locked homepage. Does not hide unlocked notes from navigation.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "defaultPassword",
+      "name": "Shared password for selected notes",
+      "description": "Set this once, then add a checkbox property named lock to each note you want to protect and check it. Passwords are stored in your garden source; use a unique passphrase.",
+      "type": "text",
+      "default": ""
+    },
+    {
+      "key": "notePasswords",
+      "name": "Different passwords by URL (advanced, optional)",
+      "description": "Optional JSON map of exact published URL paths to per-note passphrases, such as {\"/private-note/\":\"different passphrase\"}. Leave {} to use the shared password.",
+      "type": "text",
+      "default": "{}"
+    },
+    {
+      "key": "excludeLockedFromSearch",
+      "name": "Exclude locked notes from search",
+      "description": "Remove locked notes from searchIndex.json. Does not hide direct URLs or page HTML.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "excludeLockedFromFeed",
+      "name": "Exclude locked notes from RSS",
+      "description": "Remove locked notes from feed.xml. Does not hide direct URLs or page HTML.",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}
