@@ -31,48 +31,24 @@
 <path d="M -25 880 C -25 1295.075896674331, 895 944.9241033256689, 895 1360" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="5769364a7689ee95"  marker-end="url(#arrow-vartextmuted)" />
 <path d="M -25 880 C -25 1575.045322263232, 1645 664.954677736768, 1645 1360" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="602329079fb54f79"  marker-end="url(#arrow-vartextmuted)" />
 		</svg>
-		<div class="canvas-node canvas-node-group " data-node-id="7c5d902341979018" style="transform: translate(-2020px, 800px); width: 3880px; height: 2500px;  ">
-	<div class="canvas-node-label">02 Предметы</div>
-</div>
-<div class="canvas-node canvas-node-group " data-node-id="ab50b1d51e9447fa" style="transform: translate(-2900px, -1120px); width: 3795px; height: 1520px;  ">
+		<div class="canvas-node canvas-node-group " data-node-id="ab50b1d51e9447fa" style="transform: translate(-2900px, -1120px); width: 3795px; height: 1520px;  ">
 	<div class="canvas-node-label">01 Основное</div>
 </div>
+<div class="canvas-node canvas-node-group " data-node-id="7c5d902341979018" style="transform: translate(-2020px, 800px); width: 3880px; height: 1120px;  ">
+	<div class="canvas-node-label">02 Предметы</div>
+</div>
 <div class="canvas-node canvas-node-group " data-node-id="fc82ea7f787169aa" style="transform: translate(-3720px, 1200px); width: 1080px; height: 1000px;  ">
-	<div class="canvas-node-label">Документы</div>
+	<div class="canvas-node-label">03 Документы</div>
 </div>
-<div class="canvas-node canvas-node-file has-color" data-node-id="890a1e7cce1af0af" data-file-path="01 Основное/Общая информация.md" style="transform: translate(-1947px, -1049px); width: 662px; height: 901px; --canvas-color: #fb464c;">
-	<div class="canvas-node-label">Общая информация</div>
+<div class="canvas-node canvas-node-file has-color" data-node-id="b83af9e64133aad0" data-file-path="02 Предметы/Основы российской государственности.md" style="transform: translate(1445px, 1360px); width: 400px; height: 340px; --canvas-color: #e9973f;">
+	<div class="canvas-node-label">Основы российской государственности</div>
 	<div class="canvas-node-container">
 		<div class="canvas-node-content markdown-embed">
-			<iframe src="/01-osnovnoe/obshhaya-informacziya//" class="canvas-file-iframe" loading="lazy"></iframe>
+			<iframe src="/02-predmety/osnovy-rossijskoj-gosudarstvennosti//" class="canvas-file-iframe" loading="lazy"></iframe>
 		</div>
 	</div>
 </div>
-<div class="canvas-node canvas-node-file " data-node-id="ae3ef3d0bed9ef81" data-file-path="01 Основное/письмо на почту 11 августа 2026.md" style="transform: translate(-4000px, -773px); width: 400px; height: 400px; ">
-	<div class="canvas-node-label">письмо на почту 11 августа 2026</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/01-osnovnoe/pismo-na-pochtu-11-avgusta-2026//" class="canvas-file-iframe" loading="lazy"></iframe>
-		</div>
-	</div>
-</div>
-<div class="canvas-node canvas-node-file has-color" data-node-id="283d7233d3305186" data-file-path="02 Предметы/Физра и спорт.md" style="transform: translate(-1406px, 1360px); width: 571px; height: 1920px; --canvas-color: #e9973f;">
-	<div class="canvas-node-label">Физра и спорт</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/02-predmety/fizra-i-sport//" class="canvas-file-iframe" loading="lazy"></iframe>
-		</div>
-	</div>
-</div>
-<div class="canvas-node canvas-node-file has-color" data-node-id="a4cf7bc5173c5f00" data-file-path="02 Предметы/Линейная алгебра и аналитическая геометрия.md" style="transform: translate(-675px, 1360px); width: 460px; height: 1920px; --canvas-color: #e9973f;">
-	<div class="canvas-node-label">Линейная алгебра и аналитическая геометрия</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/02-predmety/linejnaya-algebra-i-analiticheskaya-geometriya//" class="canvas-file-iframe" loading="lazy"></iframe>
-		</div>
-	</div>
-</div>
-<div class="canvas-node canvas-node-file has-color" data-node-id="c3fcf146eadde4a8" data-file-path="02 Предметы/История Росии.md" style="transform: translate(-85px, 1360px); width: 630px; height: 1920px; --canvas-color: #e9973f;">
+<div class="canvas-node canvas-node-file has-color" data-node-id="c3fcf146eadde4a8" data-file-path="02 Предметы/История Росии.md" style="transform: translate(-85px, 1360px); width: 630px; height: 340px; --canvas-color: #e9973f;">
 	<div class="canvas-node-label">История Росии</div>
 	<div class="canvas-node-container">
 		<div class="canvas-node-content markdown-embed">
@@ -80,11 +56,49 @@
 		</div>
 	</div>
 </div>
-<div class="canvas-node canvas-node-file has-color" data-node-id="1e8ba8f60694a204" data-file-path="02 Предметы/Математический анализ.md" style="transform: translate(645px, 1360px); width: 500px; height: 1920px; --canvas-color: #e9973f;">
+<div class="canvas-node canvas-node-file has-color" data-node-id="1e8ba8f60694a204" data-file-path="02 Предметы/Математический анализ.md" style="transform: translate(645px, 1360px); width: 500px; height: 340px; --canvas-color: #e9973f;">
 	<div class="canvas-node-label">Математический анализ</div>
 	<div class="canvas-node-container">
 		<div class="canvas-node-content markdown-embed">
 			<iframe src="/02-predmety/matematicheskij-analiz//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file has-color" data-node-id="a4cf7bc5173c5f00" data-file-path="02 Предметы/Линейная алгебра и аналитическая геометрия.md" style="transform: translate(-675px, 1360px); width: 460px; height: 360px; --canvas-color: #e9973f;">
+	<div class="canvas-node-label">Линейная алгебра и аналитическая геометрия</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/02-predmety/linejnaya-algebra-i-analiticheskaya-geometriya//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file has-color" data-node-id="283d7233d3305186" data-file-path="02 Предметы/Физра и спорт.md" style="transform: translate(-1406px, 1360px); width: 571px; height: 360px; --canvas-color: #e9973f;">
+	<div class="canvas-node-label">Физра и спорт</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/02-predmety/fizra-i-sport//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file has-color" data-node-id="51dd46cc5a68f01a" data-file-path="02 Предметы/Общая и неорганическая химия.md" style="transform: translate(-1995px, 1360px); width: 480px; height: 360px; --canvas-color: #e9973f;">
+	<div class="canvas-node-label">Общая и неорганическая химия</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/02-predmety/obshhaya-i-neorganicheskaya-himiya//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="a20a3ea5715493c7" style="transform: translate(-155px, 820px); width: 260px; height: 60px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="0J/RgNC10LTQvNC10YLRiw=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file canvas-node-image " data-node-id="189829934867cca3" style="transform: translate(-3000px, 1321px); width: 280px; height: 399px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content image-embed">
+			<img src="/img/user/03%20%D0%94%D0%BE%D0%BA%D0%B8/%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%20%D0%BE%D1%84%D0%BE%D0%BC%D1%80%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F.jpg" alt="пример офомрления.jpg" loading="lazy" />
 		</div>
 	</div>
 </div>
@@ -96,6 +110,14 @@
 		</div>
 	</div>
 </div>
+<div class="canvas-node canvas-node-file has-color" data-node-id="890a1e7cce1af0af" data-file-path="01 Основное/Общая информация.md" style="transform: translate(-1947px, -1049px); width: 662px; height: 901px; --canvas-color: #fb464c;">
+	<div class="canvas-node-label">Общая информация</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/01-osnovnoe/obshhaya-informacziya//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
 <div class="canvas-node canvas-node-file has-color" data-node-id="9506b4a8620c70b1" data-file-path="01 Основное/экзамены.md" style="transform: translate(-320px, -953px); width: 500px; height: 760px; --canvas-color: #fb464c;">
 	<div class="canvas-node-label">экзамены</div>
 	<div class="canvas-node-container">
@@ -104,56 +126,26 @@
 		</div>
 	</div>
 </div>
-<div class="canvas-node canvas-node-file " data-node-id="6c20164342c1b728" data-file-path="01 Основное/Люди.md" style="transform: translate(-2480px, -953px); width: 438px; height: 304px; ">
-	<div class="canvas-node-label">Люди</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/01-osnovnoe/lyudi//" class="canvas-file-iframe" loading="lazy"></iframe>
-		</div>
-	</div>
-</div>
-<div class="canvas-node canvas-node-file has-color" data-node-id="51dd46cc5a68f01a" data-file-path="02 Предметы/Общая и неорганическая химия.md" style="transform: translate(-1995px, 1360px); width: 480px; height: 1920px; --canvas-color: #e9973f;">
-	<div class="canvas-node-label">Общая и неорганическая химия</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/02-predmety/obshhaya-i-neorganicheskaya-himiya//" class="canvas-file-iframe" loading="lazy"></iframe>
-		</div>
-	</div>
-</div>
-<div class="canvas-node canvas-node-file has-color" data-node-id="b83af9e64133aad0" data-file-path="02 Предметы/Основы российской государственности.md" style="transform: translate(1445px, 1360px); width: 400px; height: 1920px; --canvas-color: #e9973f;">
-	<div class="canvas-node-label">Основы российской государственности</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/02-predmety/osnovy-rossijskoj-gosudarstvennosti//" class="canvas-file-iframe" loading="lazy"></iframe>
-		</div>
-	</div>
-</div>
-<div class="canvas-node canvas-node-text " data-node-id="a20a3ea5715493c7" style="transform: translate(-155px, 820px); width: 260px; height: 60px; ">
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-rendered">
-			<div class="canvas-node-text-content" data-markdown="0J/RgNC10LTQvNC10YLRiw=="></div>
-		</div>
-	</div>
-</div>
-<div class="canvas-node canvas-node-file canvas-node-image " data-node-id="189829934867cca3" style="transform: translate(-3040px, 1360px); width: 280px; height: 399px; ">
-	<div class="canvas-node-container">
-		<div class="canvas-node-content image-embed">
-			<img src="/img/user/03%20%D0%94%D0%BE%D0%BA%D0%B8/%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%20%D0%BE%D1%84%D0%BE%D0%BC%D1%80%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F.jpg" alt="пример офомрления.jpg" loading="lazy" />
-		</div>
-	</div>
-</div>
-<div class="canvas-node canvas-node-text " data-node-id="b7f822cc928baa78" style="transform: translate(-3620px, 1720px); width: 260px; height: 60px; ">
+<div class="canvas-node canvas-node-text " data-node-id="b7f822cc928baa78" style="transform: translate(-3620px, 1720px); width: 260px; height: 120px; ">
 	<div class="canvas-node-container">
 		<div class="canvas-node-content markdown-rendered">
 			<div class="canvas-node-text-content" data-markdown=""></div>
 		</div>
 	</div>
 </div>
-<div class="canvas-node canvas-node-file " data-node-id="db24dd591608f834" data-file-path="медиа/Темы рефератов по ОРГ.docx" style="transform: translate(-3620px, 1280px); width: 400px; height: 400px; ">
-	<div class="canvas-node-label">Темы рефератов по ОРГ.docx</div>
+<div class="canvas-node canvas-node-file " data-node-id="ae3ef3d0bed9ef81" data-file-path="01 Основное/письмо на почту 11 августа 2026.md" style="transform: translate(-4000px, -773px); width: 400px; height: 400px; ">
+	<div class="canvas-node-label">письмо на почту 11 августа 2026</div>
 	<div class="canvas-node-container">
 		<div class="canvas-node-content markdown-embed">
-			<iframe src="/media/temy-referatov-po-org//" class="canvas-file-iframe" loading="lazy"></iframe>
+			<iframe src="/01-osnovnoe/pismo-na-pochtu-11-avgusta-2026//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="6c20164342c1b728" data-file-path="01 Основное/Люди.md" style="transform: translate(-2480px, -953px); width: 438px; height: 304px; ">
+	<div class="canvas-node-label">Люди</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/01-osnovnoe/lyudi//" class="canvas-file-iframe" loading="lazy"></iframe>
 		</div>
 	</div>
 </div>
